@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat KW - PC Version</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div id="app">
+        <div id="screen-home" class="screen active">
+            <div class="header">
+                <div class="user-meta">
+                    <img id="my-pfp" src="https://i.pravatar.cc/150?u=me">
+                    <div>
+                        <div class="my-name-label">Me: <span id="my-name">...</span></div>
+                        <div class="my-code-label">My Code: <span id="my-display-code">----</span></div>
+                    </div>
+                </div>
+                <button class="btn-add" onclick="addFriend()">+ Add Friend Code</button>
+            </div>
+            <div id="contact-list"></div>
+        </div>
+
+        <div id="screen-chat" class="screen">
+            <div class="chat-header">
+                <i class="fas fa-arrow-left" onclick="closeChat()"></i>
+                <img id="chat-pfp" src="">
+                <div class="info">
+                    <b id="chat-name">Nama</b>
+                    <p id="chat-status">Online</p>
+                </div>
+            </div>
+            <div id="chat-box"></div>
+            <div class="input-area">
+                <input type="text" id="userInput" placeholder="Ketik pesan...">
+                <button id="sendBtn"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+  <script src="https://unpkg.com/peerjs@1.5.2/dist/peerjs.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
